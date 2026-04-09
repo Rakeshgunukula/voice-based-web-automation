@@ -1,0 +1,3 @@
+selenium
+pyttsx3
+webdriver_manager
