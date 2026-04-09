@@ -13,5 +13,5 @@ A Python-based automation tool that interacts with e-commerce platforms using Se
 - **Voice Engine:** pyttsx3
 
 ## 📺 Demo
-![Screen Recording 2026-04-09 204424](https://github.com/user-attachments/assets/520268f5-5458-4c15-80ea-cc8f219f0c74)
+https://github.com/user-attachments/assets/88f9a086-a24c-444a-b457-c1578c3e0ecb
 
